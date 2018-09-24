@@ -17,8 +17,8 @@
  3) ### -Q str (--quotestr=str)
 ###  Set the quoting string for justifying. The default is "^([ \t]*[#:>\|}])+" if extended regular expression support is available, or "> " otherwise. Note that \t stands for a Tab.
 
- 4)### -R (--restricted)
+ 4)### ### -R (--restricted)
 ###  Restricted mode: don't read or write to any file not specified on the command line; read any nanorc files; allow suspending; allow a file to be appended to, prepended to, or saved under a different name if it already has one; or use backup files or spell checking. Also accessible by invoking nano with any name beginning with 'r' (e.g. "rnano").
 
- 5)### -S (--smooth)
+ 5)### ### -S (--smooth)
 ### ### ### Enable smooth scrolling. Text will scroll line-by-line, instead of the usual chunk-by-chunk behavior.
