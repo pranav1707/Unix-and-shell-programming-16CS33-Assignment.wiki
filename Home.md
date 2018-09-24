@@ -8,8 +8,8 @@
 ### ###  package. Rather than just copying Pico's look and feel, nano also implements some missing (or disabled by default) features in Pico, such as "search and replace" and "go to line and column number.
 
 
- 1) -O (--morespace)
- Use the blank line below the titlebar as extra editing space.
+ 1) ### -O (--morespace)
+###  Use the blank line below the titlebar as extra editing space.
 
  2) -P (--preserve)
  Preserve the XON and XOFF sequences (^Q and ^S) so they will be caught by the terminal
